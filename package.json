@@ -1,0 +1,18 @@
+{
+  "name": "real-time-weapon-detection-system",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "backend:dev": "python backend/app.py",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "dev": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm --prefix frontend run build",
+    "start:frontend": "npm --prefix frontend run start",
+    "start": "npm --prefix frontend run start",
+    "lint": "npm --prefix frontend run lint"
+  }
+}
+
